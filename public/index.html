@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>AML Analyzer</title>
+ <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Roboto+Mono&display=swap" rel="stylesheet">
+ <style>
+ * { margin: 0; padding: 0; box-sizing: border-box; }
+ body { font-family: 'Inter', sans-serif; background: #f7f9fc; color: #0f172a; min-height: 100vh; padding: 2rem; }
+ .container { max-width: 800px; margin: 0 auto; }
+ h1 { font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem; }
+ .subtitle { color: #64748b; font-size: 0.9rem; margin-bottom: 1.5rem; }
+ .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.5rem; margin-bottom: 1rem; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+ .stats { display: flex; gap: 2rem; margin-bottom: 1rem; }
+ .stat { display: flex; flex-direction: column; }
+ .stat-val { font-size: 1.25rem; font-weight: 600; color: #4f46e5; }
+ .stat-label { font-size: 0.75rem; color: #64748b; text-transform: uppercase; }
+ .chains { display: flex; gap: 0.25rem; background: #f1f5f9; padding: 0.25rem; border-radius: 8px; margin-bottom: 1rem; }
+ .chain { background: transparent; border: none; padding: 0.4rem 0.75rem; border-radius: 6px; font-size: 0.8rem; color: #64748b; cursor: pointer; }
+ .chain.active { background: #fff; color: #4f46e5; font-weight: 600; }
+ .search-box { display: flex; gap: 0.5rem; }
+ .search-input { flex: 1; background: #fff; border: 1px solid #e2e8f0; padding: 0.75rem 1rem; border-radius: 8px; font-family: 'Roboto Mono', monospace; font-size: 0.9rem; }
+ .search-btn { background: #4f46e5; color: #fff; border: none; padding: 0 1.5rem; border-radius: 8px; font-weight: 500; cursor: pointer; }
+ .search-btn:hover { background: #4338ca; }
+ .search-btn:disabled { opacity: 0.5; }
+ .history { margin-top: 0.75rem; font-size: 0.8rem; color: #64748b; }
+ .history span { background: #f1f5f9; padding: 0.2rem 0.5rem; border-radius: 4px; margin-right: 0.5rem; cursor: pointer; }
+ .result { display: none; }
+ .result.show { display: block; }
+ .result-header { display: flex; justify-content: space-between; align-items: center; padding-bottom: 1rem; border-bottom: 1px solid #e2e8f0; margin-bottom: 1rem; }
+ .badge { padding: 0.3rem 0.8rem; border-radius: 9999px; font-size: 0.75rem; font-weight: 700; text-transform: uppercase; }
+ .badge.low { background: #d1fae5; color: #059669; }
+ .badge.medium { background: #fef3c7; color: #d97706; }
+ .badge.high { background: #fee2e2; color: #dc2626; }
+ .info-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-bottom: 1rem; }
+ .info-item { display: flex; flex-direction: column; }
+ .info-label { font-size: 0.75rem; color: #64748b; text-transform: uppercase; }
+ .info-val { font-size: 1rem; font-weight: 500; }
+ .loader { display: none; text-align: center; padding: 2rem; }
+ .loader.show { display: block; }
+ .error { color: #dc2626; padding: 1rem; background: #fee2e2; border-radius: 8px; display: none; margin-bottom: 1rem; }
+ .error.show { display: block; }
+ .api-note { font-size: 0.75rem; color: #94a3b8; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #e2e8f0; }
+ </style>
+</head>
+<body>
+ <div class="container">
+  <div class="card">
+   <h1>AML Analyzer</h1>
+   <p class="subtitle">Blockchain risk assessment</p>
+   <div class="stats">
+    <div class="stat"><span class="stat-val">5,061</span><span class="stat-label">Entities</span></div>
+    <div class="stat"><span class="stat-val">9</span><span class="stat-label">Networks</span></div>
+    <div class="stat"><span class="stat-val">93+</span><span class="stat-label">Sources</span></div>
+   </div>
+  </div>
+
+  <div class="card">
+   <div class="chains">
+    <button class="chain active" data-chain="eth">ETH</button>
+    <button class="chain" data-chain="bsc">BSC</button>
+    <button class="chain" data-chain="polygon">POL</button>
+    <button class="chain" data-chain="arb">ARB</button>
+    <button class="chain" data-chain="avax">AVAX</button>
+   </div>
+   <div class="search-box">
+    <input type="text" id="addressInput" class="search-input" placeholder="Enter address (0x...)">
+    <button id="searchBtn" class="search-btn">Analyze</button>
+   </div>
+   <div class="history" id="history"></div>
+  </div>
+
+  <div class="loader" id="loader">Analyzing...</div>
+  <div class="error" id="error"></div>
+
+  <div class="card result" id="result">
+   <div class="result-header">
+    <div><span class="info-label">Address</span><div class="info-val" id="riskAddress" style="font-family:monospace;"></div></div>
+    <div class="badge" id="riskBadge">LOW RISK</div>
+   </div>
+   <div class="info-grid">
+    <div class="info-item"><span class="info-label">Risk Score</span><span class="info-val" id="riskScore">0</span></div>
+    <div class="info-item"><span class="info-label">Network</span><span class="info-val" id="riskChain">ETH</span></div>
+    <div class="info-item"><span class="info-label">Entity</span><span class="info-val" id="riskEntity">-</span></div>
+    <div class="info-item"><span class="info-label">Type</span><span class="info-val" id="riskType">-</span></div>
+   </div>
+   <div id="factorsBox" style="display:none; background:#fef2f2;border:1px solid #fecaca;border-radius:8px;padding:1rem;margin-top:1rem;">
+    <div style="color:#dc2626;font-weight:600;margin-bottom:0.5rem;">⚠️ Risk Factors</div>
+    <ul id="factorsList" style="color:#dc2626;font-size:0.85rem;list-style:none;"></ul>
+   </div>
+   <p class="api-note">API 受限时功能不受影响 - 基于本地实体库分析</p>
+  </div>
+ </div>
+
+ <script>
+ const $ = id => document.getElementById(id);
+ let currentChain = 'eth';
+
+ // Chains
+ document.querySelectorAll('.chain').forEach(c => c.onclick = e => {
+   document.querySelectorAll('.chain').forEach(x => x.classList.remove('active'));
+   e.target.classList.add('active');
+   currentChain = e.target.dataset.chain;
+ });
+
+ // History
+ function loadHistory() {
+   try {
+     const h = JSON.parse(localStorage.getItem('aml_history') || '[]');
+     $('history').innerHTML = h.length ? 'Recent: ' + h.slice(0,3).map(a => 
+       `<span onclick="fill('${a}')">${a.slice(0,6)}...${a.slice(-4)}</span>`).join('') : '';
+   } catch(e) {}
+ }
+ window.fill = addr => { $('addressInput').value = addr; search(); };
+
+ // Search
+ $('searchBtn').onclick = search;
+ $('addressInput').onkeypress = e => e.key === 'Enter' && search();
+
+ async function search() {
+   const addr = $('addressInput').value.trim();
+   if (!addr) return;
+
+   try {
+     let h = JSON.parse(localStorage.getItem('aml_history') || '[]');
+     h = [addr, ...h.filter(x => x !== addr)].slice(0, 5);
+     localStorage.setItem('aml_history', JSON.stringify(h));
+     loadHistory();
+   } catch(e) {}
+
+   $('loader').classList.add('show');
+   $('error').classList.remove('show');
+   $('result').classList.remove('show');
+   $('searchBtn').disabled = true;
+
+   try {
+     const res = await fetch('/api/analyze', {
+       method: 'POST',
+       headers: {'Content-Type':'application/json'},
+       body: JSON.stringify({ address: addr, chain: currentChain })
+     });
+     const data = await res.json();
+     showResult(data);
+   } catch(e) {
+     $('error').textContent = e.message;
+     $('error').classList.add('show');
+   } finally {
+     $('loader').classList.remove('show');
+     $('searchBtn').disabled = false;
+   }
+ }
+
+ function showResult(d) {
+   $('riskAddress').textContent = d.address;
+   $('riskScore').textContent = d.riskScore || 0;
+   $('riskChain').textContent = d.chainName || currentChain.toUpperCase();
+   $('riskEntity').textContent = d.entity?.name || 'Unknown';
+   $('riskType').textContent = d.entity?.type || '-';
+   
+   const badge = $('riskBadge');
+   badge.className = 'badge ' + (d.riskLevel || 'low').toLowerCase();
+   badge.textContent = (d.riskLevel || 'LOW') + ' RISK';
+
+   // Factors
+   const factors = d.riskFactors || [];
+   const factorsBox = $('factorsBox');
+   const factorsList = $('factorsList');
+   if (factors.length > 0) {
+     factorsList.innerHTML = factors.map(f => `<li style="margin-bottom:0.25rem;">• ${f.factor || f}</li>`).join('');
+     factorsBox.style.display = 'block';
+   } else {
+     factorsBox.style.display = 'none';
+   }
+
+   $('result').classList.add('show');
+ }
+
+ loadHistory();
+ </script>
+</body>
+</html>

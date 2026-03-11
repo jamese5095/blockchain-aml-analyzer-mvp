@@ -1,0 +1,1487 @@
+{
+  "addresses": [
+    {
+      "address": "0x1234567890abcdef1234567890abcdef12345678",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:06.366Z",
+      "metadata": {},
+      "status": "pending"
+    },
+    {
+      "address": "0x4e4f4f424f434f494e2063617368",
+      "source": "manual",
+      "sourceName": "Manual Review",
+      "trustLevel": 6,
+      "riskLevel": "pending",
+      "addedAt": "2026-03-10T11:38:19.805Z",
+      "metadata": {
+        "address": "0x4e4f4f424f434f494e2063617368",
+        "name": "Manual Blacklist",
+        "type": "blacklist",
+        "risk": "high",
+        "source": "manual"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x3c5ee387999b07b9bfe8d5b4d6e4b7e9f8d7c6b5",
+      "source": "manual",
+      "sourceName": "Manual Review",
+      "trustLevel": 6,
+      "riskLevel": "pending",
+      "addedAt": "2026-03-10T11:38:19.806Z",
+      "metadata": {
+        "address": "0x3c5ee387999b07b9bfe8d5b4d6e4b7e9f8d7c6b5",
+        "name": "Manual Blacklist",
+        "type": "blacklist",
+        "risk": "high",
+        "source": "manual"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x5f52dc5a3d89c2c5b4d6e7f8a9b0c1d2e3f4a5b6",
+      "source": "manual",
+      "sourceName": "Manual Review",
+      "trustLevel": 6,
+      "riskLevel": "pending",
+      "addedAt": "2026-03-10T11:38:19.806Z",
+      "metadata": {
+        "address": "0x5f52dc5a3d89c2c5b4d6e7f8a9b0c1d2e3f4a5b6",
+        "name": "Manual Blacklist",
+        "type": "blacklist",
+        "risk": "high",
+        "source": "manual"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x2d8c69356cf4f5a9e8d5c6b7a9f8e5d4c3b2a1f0",
+      "source": "manual",
+      "sourceName": "Manual Review",
+      "trustLevel": 6,
+      "riskLevel": "pending",
+      "addedAt": "2026-03-10T11:38:19.806Z",
+      "metadata": {
+        "address": "0x2d8c69356cf4f5a9e8d5c6b7a9f8e5d4c3b2a1f0",
+        "name": "Manual Blacklist",
+        "type": "blacklist",
+        "risk": "high",
+        "source": "manual"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x1c3d8b9a0e9d5c6b7a8f9e0d1c2b3a4f5e6d7c8b",
+      "source": "manual",
+      "sourceName": "Manual Review",
+      "trustLevel": 6,
+      "riskLevel": "pending",
+      "addedAt": "2026-03-10T11:38:19.806Z",
+      "metadata": {
+        "address": "0x1c3d8b9a0e9d5c6b7a8f9e0d1c2b3a4f5e6d7c8b",
+        "name": "Manual Blacklist",
+        "type": "blacklist",
+        "risk": "high",
+        "source": "manual"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x8f3cf7ad23cd3cadbd9735aff958023239c6a063",
+      "source": "manual",
+      "sourceName": "Manual Review",
+      "trustLevel": 6,
+      "riskLevel": "pending",
+      "addedAt": "2026-03-10T11:38:19.806Z",
+      "metadata": {
+        "address": "0x8f3cf7ad23cd3cadbd9735aff958023239c6a063",
+        "name": "Manual Blacklist",
+        "type": "blacklist",
+        "risk": "high",
+        "source": "manual"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x47ac0fb4f2d84898e4d9e7b4dab3c24507a6d4df",
+      "source": "manual",
+      "sourceName": "Manual Review",
+      "trustLevel": 6,
+      "riskLevel": "pending",
+      "addedAt": "2026-03-10T11:38:19.806Z",
+      "metadata": {
+        "address": "0x47ac0fb4f2d84898e4d9e7b4dab3c24507a6d4df",
+        "name": "Manual Blacklist",
+        "type": "blacklist",
+        "risk": "high",
+        "source": "manual"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x098b716b8aaf21512996dc57eb0615e2383e2f96",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.806Z",
+      "metadata": {
+        "address": "0x098b716b8aaf21512996dc57eb0615e2383e2f96",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xa0e1c89ef1a489c9c7de96311ed5ce5d32c20e4b",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.806Z",
+      "metadata": {
+        "address": "0xa0e1c89ef1a489c9c7de96311ed5ce5d32c20e4b",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x3cffd56b47b7b41c56258d9c7731abadc360e073",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.807Z",
+      "metadata": {
+        "address": "0x3cffd56b47b7b41c56258d9c7731abadc360e073",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x53b6936513e738f44fb50d2b9476730c0ab3bfc1",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.807Z",
+      "metadata": {
+        "address": "0x53b6936513e738f44fb50d2b9476730c0ab3bfc1",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x35fb6f6db4fb05e6a4ce86f2c93691425626d4b1",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.807Z",
+      "metadata": {
+        "address": "0x35fb6f6db4fb05e6a4ce86f2c93691425626d4b1",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xf7b31119c2682c88d88d455dbb9d5932c65cf1be",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.807Z",
+      "metadata": {
+        "address": "0xf7b31119c2682c88d88d455dbb9d5932c65cf1be",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x3e37627deaa754090fbfbb8bd226c1ce66d255e9",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.807Z",
+      "metadata": {
+        "address": "0x3e37627deaa754090fbfbb8bd226c1ce66d255e9",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x08723392ed15743cc38513c4925f5e6be5c17243",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.807Z",
+      "metadata": {
+        "address": "0x08723392ed15743cc38513c4925f5e6be5c17243",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x7f367cc41522ce07553e823bf3be79a889debe1b",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.808Z",
+      "metadata": {
+        "address": "0x7f367cc41522ce07553e823bf3be79a889debe1b",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xd882cfc20f52f2599d84b8e8d58c7fb62cfe344b",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.808Z",
+      "metadata": {
+        "address": "0xd882cfc20f52f2599d84b8e8d58c7fb62cfe344b",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x901bb9583b24d97e995513c6778dc6888ab6870e",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.808Z",
+      "metadata": {
+        "address": "0x901bb9583b24d97e995513c6778dc6888ab6870e",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xa7e5d5a720f06526557c513402f2e6b5fa20b008",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.808Z",
+      "metadata": {
+        "address": "0xa7e5d5a720f06526557c513402f2e6b5fa20b008",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.808Z",
+      "metadata": {
+        "address": "0x8576acc5c05d6ce88f4e49bf65bdf0c62f91353c",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x1da5821544e25c636c1417ba96ade4cf6d2f9b5a",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.808Z",
+      "metadata": {
+        "address": "0x1da5821544e25c636c1417ba96ade4cf6d2f9b5a",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x7db418b5d567a4e0e8c59ad71be1fce48f3e6107",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.808Z",
+      "metadata": {
+        "address": "0x7db418b5d567a4e0e8c59ad71be1fce48f3e6107",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x72a5843cc08275c8171e582972aa4fda8c397b2a",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.809Z",
+      "metadata": {
+        "address": "0x72a5843cc08275c8171e582972aa4fda8c397b2a",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x7f19720a857f834887fc9a7bc0a0fbe7fc7f8102",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.812Z",
+      "metadata": {
+        "address": "0x7f19720a857f834887fc9a7bc0a0fbe7fc7f8102",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x9f4cda013e354b8fc285bf4b9a60460cee7f7ea9",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.812Z",
+      "metadata": {
+        "address": "0x9f4cda013e354b8fc285bf4b9a60460cee7f7ea9",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x3cbded43efdaf0fc77b9c55f6fc9988fcc9b757d",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.813Z",
+      "metadata": {
+        "address": "0x3cbded43efdaf0fc77b9c55f6fc9988fcc9b757d",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x2f389ce8bd8ff92de3402ffce4691d17fc4f6535",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.813Z",
+      "metadata": {
+        "address": "0x2f389ce8bd8ff92de3402ffce4691d17fc4f6535",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x19aa5fe80d33a56d56c78e82ea5e50e5d80b4dff",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.813Z",
+      "metadata": {
+        "address": "0x19aa5fe80d33a56d56c78e82ea5e50e5d80b4dff",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xe7aa314c77f4233c18c6cc84384a9247c0cf367b",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.813Z",
+      "metadata": {
+        "address": "0xe7aa314c77f4233c18c6cc84384a9247c0cf367b",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x308ed4b7b49797e1a98d3818bff6fe5385410370",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.813Z",
+      "metadata": {
+        "address": "0x308ed4b7b49797e1a98d3818bff6fe5385410370",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x67d40ee1a85bf4a4bb7ffae16de985e8427b6b45",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.813Z",
+      "metadata": {
+        "address": "0x67d40ee1a85bf4a4bb7ffae16de985e8427b6b45",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x6f1ca141a28907f78ebaa64fb83a9088b02a8352",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.813Z",
+      "metadata": {
+        "address": "0x6f1ca141a28907f78ebaa64fb83a9088b02a8352",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x48549a34ae37b12f6a30566245176994e17c6b4a",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.813Z",
+      "metadata": {
+        "address": "0x48549a34ae37b12f6a30566245176994e17c6b4a",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x5512d943ed1f7c8a43f3435c85f7ab68b30121b0",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.814Z",
+      "metadata": {
+        "address": "0x5512d943ed1f7c8a43f3435c85f7ab68b30121b0",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xc455f7fd3e0e12afd51fba5c106909934d8a0e4a",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.814Z",
+      "metadata": {
+        "address": "0xc455f7fd3e0e12afd51fba5c106909934d8a0e4a",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xfec8a60023265364d066a1212fde3930f6ae8da7",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.814Z",
+      "metadata": {
+        "address": "0xfec8a60023265364d066a1212fde3930f6ae8da7",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x7ff9cfad3877f21d41da833e2f775db0569ee3d9",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.814Z",
+      "metadata": {
+        "address": "0x7ff9cfad3877f21d41da833e2f775db0569ee3d9",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x8dce2aac0de82bdcaf6b4373b79f94331b8e4995",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.814Z",
+      "metadata": {
+        "address": "0x8dce2aac0de82bdcaf6b4373b79f94331b8e4995",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xf4377eda661e04b6dda78969796ed31658d602d4",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.814Z",
+      "metadata": {
+        "address": "0xf4377eda661e04b6dda78969796ed31658d602d4",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xb338962b92cd818d6aef0a32a9ecd01212a71f33",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.814Z",
+      "metadata": {
+        "address": "0xb338962b92cd818d6aef0a32a9ecd01212a71f33",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x57ec89a0c056163a0314e413320f9b3abe761259",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.814Z",
+      "metadata": {
+        "address": "0x57ec89a0c056163a0314e413320f9b3abe761259",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xd8500c631dc32fa18645b7436344a99e4825e10e",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.814Z",
+      "metadata": {
+        "address": "0xd8500c631dc32fa18645b7436344a99e4825e10e",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x7ced75026204ac29c34bea98905d4c949f27361e",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.815Z",
+      "metadata": {
+        "address": "0x7ced75026204ac29c34bea98905d4c949f27361e",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xc2a3829f459b3edd87791c74cd45402ba0a20be3",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.815Z",
+      "metadata": {
+        "address": "0xc2a3829f459b3edd87791c74cd45402ba0a20be3",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x3ad9db589d201a710ed237c829c7860ba86510fc",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.815Z",
+      "metadata": {
+        "address": "0x3ad9db589d201a710ed237c829c7860ba86510fc",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x83e5bc4ffa856bb84bb88581f5dd62a433a25e0d",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.815Z",
+      "metadata": {
+        "address": "0x83e5bc4ffa856bb84bb88581f5dd62a433a25e0d",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x08b2efdcdb8822efe5ad0eae55517cf5dc544251",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.815Z",
+      "metadata": {
+        "address": "0x08b2efdcdb8822efe5ad0eae55517cf5dc544251",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x04dba1194ee10112fe6c3207c0687def0e78bacf",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.815Z",
+      "metadata": {
+        "address": "0x04dba1194ee10112fe6c3207c0687def0e78bacf",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x0ee5067b06776a89ccc7dc8ee369984ad7db5e06",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.815Z",
+      "metadata": {
+        "address": "0x0ee5067b06776a89ccc7dc8ee369984ad7db5e06",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x502371699497d08d5339c870851898d6d72521dd",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.815Z",
+      "metadata": {
+        "address": "0x502371699497d08d5339c870851898d6d72521dd",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x5a14e72060c11313e38738009254a90968f58f51",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.815Z",
+      "metadata": {
+        "address": "0x5a14e72060c11313e38738009254a90968f58f51",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xefe301d259f525ca1ba74a7977b80d5b060b3cca",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.816Z",
+      "metadata": {
+        "address": "0xefe301d259f525ca1ba74a7977b80d5b060b3cca",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xd0975b32cea532eadddfc9c60481976e39db3472",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.816Z",
+      "metadata": {
+        "address": "0xd0975b32cea532eadddfc9c60481976e39db3472",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x1967d8af5bd86a497fb3dd7899a020e47560daaf",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.816Z",
+      "metadata": {
+        "address": "0x1967d8af5bd86a497fb3dd7899a020e47560daaf",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x39d908dac893cbcb53cc86e0ecc369aa4def1a29",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.816Z",
+      "metadata": {
+        "address": "0x39d908dac893cbcb53cc86e0ecc369aa4def1a29",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x4f47bc496083c727c5fbe3ce9cdf2b0f6496270c",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.816Z",
+      "metadata": {
+        "address": "0x4f47bc496083c727c5fbe3ce9cdf2b0f6496270c",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x38735f03b30fbc022ddd06abed01f0ca823c6a94",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.816Z",
+      "metadata": {
+        "address": "0x38735f03b30fbc022ddd06abed01f0ca823c6a94",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xb6f5ec1a0a9cd1526536d3f0426c429529471f40",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.816Z",
+      "metadata": {
+        "address": "0xb6f5ec1a0a9cd1526536d3f0426c429529471f40",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x97b1043abd9e6fc31681635166d430a458d14f9c",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.816Z",
+      "metadata": {
+        "address": "0x97b1043abd9e6fc31681635166d430a458d14f9c",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xe1d865c3d669dcc8c57c8d023140cb204e672ee4",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.816Z",
+      "metadata": {
+        "address": "0xe1d865c3d669dcc8c57c8d023140cb204e672ee4",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x9c2bc757b66f24d60f016b6237f8cdd414a879fa",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.817Z",
+      "metadata": {
+        "address": "0x9c2bc757b66f24d60f016b6237f8cdd414a879fa",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xdcbeffbecce100cce9e4b153c4e15cb885643193",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.817Z",
+      "metadata": {
+        "address": "0xdcbeffbecce100cce9e4b153c4e15cb885643193",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x5f48c2a71b2cc96e3f0ccae4e39318ff0dc375b2",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.817Z",
+      "metadata": {
+        "address": "0x5f48c2a71b2cc96e3f0ccae4e39318ff0dc375b2",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x5a7a51bfb49f190e5a6060a5bc6052ac14a3b59f",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.817Z",
+      "metadata": {
+        "address": "0x5a7a51bfb49f190e5a6060a5bc6052ac14a3b59f",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xed6e0a7e4ac94d976eebfb82ccf777a3c6bad921",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.817Z",
+      "metadata": {
+        "address": "0xed6e0a7e4ac94d976eebfb82ccf777a3c6bad921",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x797d7ae72ebddcdea2a346c1834e04d1f8df102b",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.817Z",
+      "metadata": {
+        "address": "0x797d7ae72ebddcdea2a346c1834e04d1f8df102b",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x931546d9e66836abf687d2bc64b30407bac8c568",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.817Z",
+      "metadata": {
+        "address": "0x931546d9e66836abf687d2bc64b30407bac8c568",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x43fa21d92141ba9db43052492e0deee5aa5f0a93",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.817Z",
+      "metadata": {
+        "address": "0x43fa21d92141ba9db43052492e0deee5aa5f0a93",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x6be0ae71e6c41f2f9d0d1a3b8d0f75e6f6a0b46e",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.818Z",
+      "metadata": {
+        "address": "0x6be0ae71e6c41f2f9d0d1a3b8d0f75e6f6a0b46e",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x530a64c0ce595026a4a556b703644228179e2d57",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.818Z",
+      "metadata": {
+        "address": "0x530a64c0ce595026a4a556b703644228179e2d57",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x983a81ca6fb1e441266d2fbcb7d8e530ac2e05a2",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.818Z",
+      "metadata": {
+        "address": "0x983a81ca6fb1e441266d2fbcb7d8e530ac2e05a2",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x961c5be54a2ffc17cf4cb021d863c42dacd47fc1",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.818Z",
+      "metadata": {
+        "address": "0x961c5be54a2ffc17cf4cb021d863c42dacd47fc1",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xfac583c0cf07ea434052c49115a4682172ab6b4f",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.818Z",
+      "metadata": {
+        "address": "0xfac583c0cf07ea434052c49115a4682172ab6b4f",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xe950dc316b836e4eefb8308bf32bf7c72a1358ff",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.818Z",
+      "metadata": {
+        "address": "0xe950dc316b836e4eefb8308bf32bf7c72a1358ff",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x21b8d56bda776bbe68655a16895afd96f5534fed",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.818Z",
+      "metadata": {
+        "address": "0x21b8d56bda776bbe68655a16895afd96f5534fed",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x175d44451403edf28469df03a9280c1197adb92c",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.818Z",
+      "metadata": {
+        "address": "0x175d44451403edf28469df03a9280c1197adb92c",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xf3701f445b6bdafedbca97d1e477357839e4120d",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.819Z",
+      "metadata": {
+        "address": "0xf3701f445b6bdafedbca97d1e477357839e4120d",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x19f8f2b0915daa12a3f5c9cf01df9e24d53794f7",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.819Z",
+      "metadata": {
+        "address": "0x19f8f2b0915daa12a3f5c9cf01df9e24d53794f7",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x0931ca4d13bb4ba75d9b7132ab690265d749a5e7",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.819Z",
+      "metadata": {
+        "address": "0x0931ca4d13bb4ba75d9b7132ab690265d749a5e7",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x1999ef52700c34de7ec2b68a28aafb37db0c5ade",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.819Z",
+      "metadata": {
+        "address": "0x1999ef52700c34de7ec2b68a28aafb37db0c5ade",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xd5ed34b52ac4ab84d8fa8a231a3218bbf01ed510",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.819Z",
+      "metadata": {
+        "address": "0xd5ed34b52ac4ab84d8fa8a231a3218bbf01ed510",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x12de548f79a50d2bd05481c8515c1ef5183666a9",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.819Z",
+      "metadata": {
+        "address": "0x12de548f79a50d2bd05481c8515c1ef5183666a9",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xdb2720ebad55399117ddb4c4a4afd9a4ccada8fe",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.820Z",
+      "metadata": {
+        "address": "0xdb2720ebad55399117ddb4c4a4afd9a4ccada8fe",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xe3d35f68383732649669aa990832e017340dbca5",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.820Z",
+      "metadata": {
+        "address": "0xe3d35f68383732649669aa990832e017340dbca5",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x532b77b33a040587e9fd1800088225f99b8b0e8a",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.820Z",
+      "metadata": {
+        "address": "0x532b77b33a040587e9fd1800088225f99b8b0e8a",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x5d5b5dafecbf31bdb08bfd3edad4f2694372d0ef",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.820Z",
+      "metadata": {
+        "address": "0x5d5b5dafecbf31bdb08bfd3edad4f2694372d0ef",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xc103b7dc095c904b92081eef0c1640081ec01c10",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.821Z",
+      "metadata": {
+        "address": "0xc103b7dc095c904b92081eef0c1640081ec01c10",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xe1e4c5e5ed8f03ae61b581e2def126025f2b9401",
+      "source": "ofac",
+      "sourceName": "OFAC SDN",
+      "trustLevel": 1,
+      "riskLevel": "high",
+      "addedAt": "2026-03-10T11:38:19.821Z",
+      "metadata": {
+        "address": "0xe1e4c5e5ed8f03ae61b581e2def126025f2b9401",
+        "name": "OFAC Sanctioned",
+        "type": "sanctioned",
+        "risk": "high",
+        "source": "OFAC SDN"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x8ba1f109551bd432803012645hac136e7647c1b",
+      "source": "exchanges",
+      "sourceName": "Manual Review",
+      "trustLevel": 6,
+      "riskLevel": "pending",
+      "addedAt": "2026-03-10T11:38:19.821Z",
+      "metadata": {
+        "address": "0x8ba1f109551bd432803012645hac136e7647c1b",
+        "name": "coinbase",
+        "type": "exchange",
+        "risk": "low",
+        "source": "exchange_wallet"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x3f5ce5fbfe3e9af3971dd833d26ba9b5c936f0be",
+      "source": "exchanges",
+      "sourceName": "Manual Review",
+      "trustLevel": 6,
+      "riskLevel": "pending",
+      "addedAt": "2026-03-10T11:38:19.821Z",
+      "metadata": {
+        "address": "0x3f5ce5fbfe3e9af3971dd833d26ba9b5c936f0be",
+        "name": "binance",
+        "type": "exchange",
+        "risk": "low",
+        "source": "exchange_wallet"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0xd8a3e24572fa9b6a2d5a31c5a8a7b2c5a8b4c5d6",
+      "source": "exchanges",
+      "sourceName": "Manual Review",
+      "trustLevel": 6,
+      "riskLevel": "pending",
+      "addedAt": "2026-03-10T11:38:19.821Z",
+      "metadata": {
+        "address": "0xd8a3e24572fa9b6a2d5a31c5a8a7b2c5a8b4c5d6",
+        "name": "binance",
+        "type": "exchange",
+        "risk": "low",
+        "source": "exchange_wallet"
+      },
+      "status": "pending"
+    },
+    {
+      "address": "0x069b2619f5eb1842cd7d5d5d89c7e0d9a0b9e4e7",
+      "source": "exchanges",
+      "sourceName": "Manual Review",
+      "trustLevel": 6,
+      "riskLevel": "pending",
+      "addedAt": "2026-03-10T11:38:19.821Z",
+      "metadata": {
+        "address": "0x069b2619f5eb1842cd7d5d5d89c7e0d9a0b9e4e7",
+        "name": "kraken",
+        "type": "exchange",
+        "risk": "low",
+        "source": "exchange_wallet"
+      },
+      "status": "pending"
+    }
+  ],
+  "lastUpdated": "2026-03-10T11:38:19.821Z"
+}

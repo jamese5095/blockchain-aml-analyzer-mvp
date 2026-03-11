@@ -1,0 +1,104 @@
+{
+  "version": "1.0.0",
+  "description": "AML Risk Scoring Rules Configuration",
+  "updatedAt": "2026-03-10T22:11:00Z",
+  
+  "riskThresholds": {
+    "HIGH": 70,
+    "MEDIUM": 40,
+    "LOW": 0
+  },
+  
+  "baseScore": {
+    "default": 20,
+    "unknownAddress": 20
+  },
+  
+  "addressTypeRiskReduction": {
+    "institution": -40,
+    "exchange": -30,
+    "defi": -30,
+    "token": -25,
+    "special": -20,
+    "social": -20
+  },
+  
+  "riskFactors": {
+    "isBlacklisted": {
+      "score": 100,
+      "level": "HIGH",
+      "description": "Address is in blacklist"
+    },
+    "interactedWithBlacklisted": {
+      "score": 80,
+      "level": "HIGH", 
+      "description": "Address interacted with blacklisted address"
+    },
+    "mixerInteraction": {
+      "score": 40,
+      "level": "HIGH",
+      "description": "Address interacted with mixer/tornado cash"
+    },
+    "fundPooling": {
+      "score": 30,
+      "level": "MEDIUM",
+      "description": "Multiple sources in, few destinations out"
+    },
+    "fundDistribution": {
+      "score": 40,
+      "level": "MEDIUM",
+      "description": "Few sources in, multiple destinations out"
+    },
+    "smurfing": {
+      "score": 30,
+      "level": "MEDIUM",
+      "description": "Small amounts in, large amount out"
+    },
+    "crossChain": {
+      "score": 20,
+      "level": "MEDIUM",
+      "description": "Cross-chain bridge interaction"
+    },
+    "batchTransfer": {
+      "score": 20,
+      "level": "MEDIUM",
+      "description": "Batch transfer pattern detected"
+    },
+    "newAddress": {
+      "score": 10,
+      "level": "LOW",
+      "description": "Recently created address"
+    }
+  },
+  
+  "patternThresholds": {
+    "fundPooling": {
+      "minSourcesIn": 5,
+      "maxDestinationsOut": 2
+    },
+    "fundDistribution": {
+      "maxSourcesIn": 2,
+      "minDestinationsOut": 5
+    },
+    "smurfing": {
+      "minSmallTransactions": 3,
+      "largeAmountMultiplier": 5
+    },
+    "batchTransfer": {
+      "minTransactions": 3,
+      "timeWindowHours": 1
+    }
+  },
+  
+  "llmAnalysis": {
+    "enabled": true,
+    "fallbackScore": 30,
+    "riskScoreRange": {
+      "min": 20,
+      "max": 60
+    }
+  },
+  
+  "whitelistPriority": true,
+  "sanctionsCheckEnabled": true
+}
